@@ -4,8 +4,8 @@ A production-ready, AI-augmented dashboard built for customer support team leads
 
 ---
 
-Live Demo
-Вы можете посмотреть проект в действии: https://dimaberkutov.github.io/customer-support-lead-dashboard/
+## Live Demo
+Check out the live version of the dashboard: https://dimaberkutov.github.io/customer-support-lead-dashboard/
 
 ---
 

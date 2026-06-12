@@ -4,6 +4,11 @@ A production-ready, AI-augmented dashboard built for customer support team leads
 
 ---
 
+Live Demo
+Вы можете посмотреть проект в действии: https://dimaberkutov.github.io/customer-support-lead-dashboard/
+
+---
+
 ## Business Purpose
 
 - **Unified ticket queue** — monitor, filter, and triage support tickets by priority, status, and category in real time
